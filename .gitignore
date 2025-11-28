@@ -1,0 +1,30 @@
+Diretórios de dependências do Node (muito grandes e desnecessários no Git)
+
+/node_modules
+/build
+/dist
+/temp
+/tmp
+
+Arquivos de log e cache
+
+.log
+npm-debug.log
+yarn-debug.log*
+.eslintcache
+
+Arquivos de sistema operacional
+
+.DS_Store
+Thumbs.db
+
+Configurações locais (evita que chaves privadas vazem)
+
+.env
+.env.local
+.local
+*.config.js
+
+Arquivos de teste e cobertura
+
+/coverage
